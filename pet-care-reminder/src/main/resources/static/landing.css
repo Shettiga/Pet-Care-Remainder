@@ -1,0 +1,60 @@
+/* ===== Landing Page Styles (index.html) ===== */
+
+/* Hero section full page background + overlay */
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+                url('https://images.unsplash.com/photo-1558788353-f76d92427f16?w=1600') center/cover no-repeat;
+    background-attachment: fixed;
+}
+
+/* Hero text container */
+.hero-content {
+    max-width: 750px;
+    animation: fadeInUp 1.3s ease-in-out;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+.hero p {
+    font-size: 1.3rem;
+    margin-bottom: 30px;
+}
+
+/* CTA Button */
+.cta-button {
+    padding: 14px 28px;
+    background: linear-gradient(90deg, #66e6ff, #66a6ff);
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: bold;
+    transition: transform 0.2s, background 0.3s;
+}
+.cta-button:hover {
+    transform: scale(1.05);
+    background: linear-gradient(90deg, #36d1c4, #a66cff);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px 0;
+    color: #f5f5f5;
+    font-size: 0.9rem;
+    background: rgba(0,0,0,0.45);
+}
+
+/* Fade in animation */
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
